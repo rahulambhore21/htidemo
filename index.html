@@ -86,7 +86,7 @@
 <body class="bg-background text-primary font-body overflow-x-hidden selection:bg-accent selection:text-white">
 <!-- TopNavBar -->
 <nav class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-md border-b border-outline-variant">
-<div class="flex justify-between items-center w-full px-8 md:px-margin-desktop h-20 max-w-container-max mx-auto">
+<div class="flex justify-between items-center w-full px-4 sm:px-8 md:px-margin-desktop h-20 max-w-container-max mx-auto">
 <div class="font-display text-2xl font-bold tracking-tighter text-primary">HTI</div>
 <div class="hidden md:flex items-center space-x-12">
 <a class="text-secondary hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium" href="#curriculum">Curriculum</a>
@@ -94,49 +94,62 @@
 <a class="text-secondary hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium" href="#insights">Insights</a>
 <a class="text-secondary hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium" href="#about">About</a>
 </div>
-<div class="flex items-center space-x-8">
+<div class="flex items-center space-x-4 sm:space-x-8">
 <button class="hidden md:block text-secondary hover:text-primary transition-colors text-sm font-medium">Login</button>
-<button class="bg-primary text-white px-8 py-3 rounded-lg text-sm font-bold lux-button">Enroll Now</button>
+<button class="bg-primary text-white px-5 sm:px-8 py-2.5 sm:py-3 rounded-lg text-xs sm:text-sm font-bold lux-button">Enroll Now</button>
+<button id="mobile-menu-btn" class="md:hidden text-primary p-1 focus:outline-none" aria-label="Toggle menu">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile dropdown menu -->
+<div id="mobile-menu" class="hidden md:hidden bg-background border-b border-outline-variant px-6 py-6 space-y-4">
+<a class="block text-secondary hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium py-2" href="#curriculum">Curriculum</a>
+<a class="block text-secondary hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium py-2" href="#institutional">Institutional</a>
+<a class="block text-secondary hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium py-2" href="#insights">Insights</a>
+<a class="block text-secondary hover:text-primary transition-colors text-sm uppercase tracking-widest font-medium py-2" href="#about">About</a>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<button class="text-secondary hover:text-primary transition-colors text-sm font-medium">Login</button>
 </div>
 </div>
 </nav>
 <main class="relative grainy-bg">
 <!-- Hero Section -->
-<section class="relative min-h-screen flex items-center pt-20 overflow-visible hero-radial" id="hero">
+<section class="relative min-h-screen flex items-center pt-24 pb-16 md:pt-20 md:pb-0 overflow-visible hero-radial" id="hero">
 <div class="absolute inset-0 financial-grid opacity-20 pointer-events-none"></div>
-<div class="max-w-container-max mx-auto px-8 md:px-margin-desktop w-full grid grid-cols-1 lg:grid-cols-12 gap-0 items-center">
+<div class="max-w-container-max mx-auto px-4 sm:px-8 md:px-margin-desktop w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-0 items-center">
 <!-- Content -->
-<div class="lg:col-span-7 z-20 space-y-12 pb-24 lg:pb-0">
+<div class="lg:col-span-7 z-20 space-y-8 sm:space-y-12 pb-8 lg:pb-0">
 <div class="reveal">
-<span class="inline-block px-4 py-1.5 border border-outline-variant rounded-full text-[10px] uppercase tracking-[0.2em] text-secondary font-bold mb-8">
+<span class="inline-block px-3.5 py-1.5 border border-outline-variant rounded-full text-[10px] sm:text-xs uppercase tracking-[0.15em] sm:tracking-[0.2em] text-secondary font-bold mb-6 sm:mb-8">
                         The Institution for Modern Markets
                     </span>
-<h1 class="font-display text-[64px] md:text-[88px] leading-[0.95] tight-tracking font-semibold text-primary mb-8">
+<h1 class="font-display text-4xl sm:text-6xl md:text-[88px] leading-[1.05] sm:leading-[0.95] tight-tracking font-semibold text-primary mb-6 sm:mb-8">
                         Precision Trading.<br/>
 <span class="text-accent italic font-light">Institutional</span> Logic.<br/>
                         Daily Discipline.
                     </h1>
-<p class="text-lg md:text-xl text-secondary max-w-lg leading-relaxed font-light">
+<p class="text-base sm:text-lg md:text-xl text-secondary max-w-lg leading-relaxed font-light">
                         Move beyond retail heuristics. Master the mechanics of institutional liquidity and risk management through high-fidelity mentorship.
                     </p>
 </div>
-<div class="flex flex-col sm:flex-row gap-6 reveal" style="transition-delay: 200ms;">
-<button class="bg-accent text-white px-10 py-5 rounded-lg font-bold text-sm uppercase tracking-widest lux-button shadow-xl shadow-accent/10">
+<div class="flex flex-col sm:flex-row gap-4 sm:gap-6 reveal" style="transition-delay: 200ms;">
+<button class="bg-accent text-white px-8 sm:px-10 py-4 sm:py-5 rounded-lg font-bold text-xs sm:text-sm uppercase tracking-widest lux-button shadow-xl shadow-accent/10 text-center">
                         Book Orientation
                     </button>
-<button class="border border-outline-variant text-primary px-10 py-5 rounded-lg font-bold text-sm uppercase tracking-widest lux-button hover:bg-surface-container">
+<button class="border border-outline-variant text-primary px-8 sm:px-10 py-4 sm:py-5 rounded-lg font-bold text-xs sm:text-sm uppercase tracking-widest lux-button hover:bg-surface-container text-center">
                         View Curriculum
                     </button>
 </div>
 </div>
 <!-- Parallax Hero Image -->
 <div class="lg:col-span-5 relative z-10 lg:-mr-32">
-<div class="parallax-hero relative w-full aspect-[4/5] md:aspect-[3/4] overflow-hidden editorial-shadow rounded-xl">
+<div class="parallax-hero relative w-full aspect-[4/3] sm:aspect-[4/5] md:aspect-[3/4] overflow-hidden editorial-shadow rounded-xl">
 <img alt="Professional trading workspace" class="w-full h-full object-cover scale-110" src="assets/hero.jpg"/>
 <div class="absolute inset-0 bg-primary/5 mix-blend-overlay"></div>
 </div>
 <!-- Cohort Badge Floating -->
-<div class="absolute -bottom-12 -left-12 bg-white p-10 editorial-shadow rounded-xl hidden xl:block max-w-[240px] border border-outline-variant reveal" style="transition-delay: 400ms;">
+<div class="absolute -bottom-12 -left-12 bg-white p-8 xl:p-10 editorial-shadow rounded-xl hidden xl:block max-w-[240px] border border-outline-variant reveal" style="transition-delay: 400ms;">
 <div class="flex flex-col space-y-4">
 <span class="text-[10px] tracking-[0.3em] font-bold text-accent uppercase">Enrollment Open</span>
 <div class="flex items-baseline gap-2">
@@ -150,59 +163,59 @@
 </div>
 </section>
 <!-- Statistics Section (Integrated) -->
-<section class="py-32 bg-white border-y border-outline-variant reveal">
-<div class="max-w-container-max mx-auto px-8 md:px-margin-desktop">
-<div class="grid grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-0">
-<div class="flex flex-col items-center lg:items-start lg:px-12 border-outline-variant lg:border-r">
-<span class="text-5xl font-display font-light mb-2 counter" data-target="10000">0</span>
-<span class="text-[10px] tracking-[0.2em] uppercase font-bold text-secondary">Traders Mentored</span>
+<section class="py-16 md:py-32 bg-white border-y border-outline-variant reveal">
+<div class="max-w-container-max mx-auto px-4 sm:px-8 md:px-margin-desktop">
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-12 lg:gap-0">
+<div class="flex flex-col items-center lg:items-start lg:px-12 border-outline-variant border-r sm:border-r lg:border-r pb-4 lg:pb-0">
+<span class="text-3xl sm:text-4xl md:text-5xl font-display font-light mb-2 counter" data-target="10000">0</span>
+<span class="text-[10px] sm:text-xs tracking-[0.1em] sm:tracking-[0.2em] uppercase font-bold text-secondary text-center lg:text-left">Traders Mentored</span>
 </div>
-<div class="flex flex-col items-center lg:items-start lg:px-12 border-outline-variant lg:border-r">
-<div class="flex items-center gap-3 mb-2">
-<span class="text-5xl font-display font-light">4.9</span>
-<span class="material-symbols-outlined text-accent text-3xl" style="font-variation-settings: 'FILL' 1;">star</span>
+<div class="flex flex-col items-center lg:items-start lg:px-12 border-outline-variant lg:border-r pb-4 lg:pb-0">
+<div class="flex items-center gap-2 sm:gap-3 mb-2">
+<span class="text-3xl sm:text-4xl md:text-5xl font-display font-light">4.9</span>
+<span class="material-symbols-outlined text-accent text-2xl sm:text-3xl" style="font-variation-settings: 'FILL' 1;">star</span>
 </div>
-<span class="text-[10px] tracking-[0.2em] uppercase font-bold text-secondary">Verified Satisfaction</span>
+<span class="text-[10px] sm:text-xs tracking-[0.1em] sm:tracking-[0.2em] uppercase font-bold text-secondary text-center lg:text-left">Verified Satisfaction</span>
 </div>
-<div class="flex flex-col items-center lg:items-start lg:px-12 border-outline-variant lg:border-r">
-<span class="text-5xl font-display font-light mb-2 counter" data-target="500">0</span>
-<span class="text-[10px] tracking-[0.2em] uppercase font-bold text-secondary">Live Case Studies</span>
+<div class="flex flex-col items-center lg:items-start lg:px-12 border-outline-variant border-r sm:border-r lg:border-r pt-4 lg:pt-0">
+<span class="text-3xl sm:text-4xl md:text-5xl font-display font-light mb-2 counter" data-target="500">0</span>
+<span class="text-[10px] sm:text-xs tracking-[0.1em] sm:tracking-[0.2em] uppercase font-bold text-secondary text-center lg:text-left">Live Case Studies</span>
 </div>
-<div class="flex flex-col items-center lg:items-start lg:px-12">
-<span class="text-5xl font-display font-light mb-2">94%</span>
-<span class="text-[10px] tracking-[0.2em] uppercase font-bold text-secondary">Continuity Rate</span>
+<div class="flex flex-col items-center lg:items-start lg:px-12 pt-4 lg:pt-0">
+<span class="text-3xl sm:text-4xl md:text-5xl font-display font-light mb-2">94%</span>
+<span class="text-[10px] sm:text-xs tracking-[0.1em] sm:tracking-[0.2em] uppercase font-bold text-secondary text-center lg:text-left">Continuity Rate</span>
 </div>
 </div>
 </div>
 </section>
 <!-- Mentorship Focus -->
-<section class="py-40 px-8 md:px-margin-desktop max-w-container-max mx-auto overflow-hidden" id="about">
-<div class="grid grid-cols-1 lg:grid-cols-2 gap-32 items-center">
+<section class="py-16 sm:py-24 md:py-40 px-4 sm:px-8 md:px-margin-desktop max-w-container-max mx-auto overflow-hidden" id="about">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-32 items-center">
 <div class="relative reveal">
 <div class="aspect-[4/3] rounded-xl overflow-hidden editorial-shadow">
 <img alt="Mentor teaching" class="w-full h-full object-cover" src="assets/mentor.jpg"/>
 </div>
 <div class="absolute -top-8 -right-8 w-48 h-48 bg-accent/5 rounded-full -z-10 blur-3xl"></div>
 </div>
-<div class="space-y-8 reveal" style="transition-delay: 200ms;">
-<h2 class="text-[10px] uppercase tracking-[0.3em] font-bold text-accent">The Human Edge</h2>
-<h3 class="text-5xl font-display tight-tracking font-semibold leading-tight">Beyond the screens: <br/>Guided market execution.</h3>
-<p class="text-lg text-secondary leading-relaxed font-light">
+<div class="space-y-6 sm:space-y-8 reveal" style="transition-delay: 200ms;">
+<h2 class="text-[10px] sm:text-xs uppercase tracking-[0.25em] sm:tracking-[0.3em] font-bold text-accent">The Human Edge</h2>
+<h3 class="text-3xl sm:text-4xl md:text-5xl font-display tight-tracking font-semibold leading-tight">Beyond the screens: <br class="hidden sm:inline"/>Guided market execution.</h3>
+<p class="text-base sm:text-lg text-secondary leading-relaxed font-light">
                     Our methodology isn't just about patterns—it's about the cognitive shifts required to trade with professional conviction. You aren't just learning a system; you're adopting a mindset.
                 </p>
-<ul class="space-y-6 pt-4">
+<ul class="space-y-5 sm:space-y-6 pt-2 sm:pt-4">
 <li class="flex items-start gap-4">
-<span class="material-symbols-outlined text-accent mt-1">check_circle</span>
+<span class="material-symbols-outlined text-accent mt-1 shrink-0">check_circle</span>
 <div>
-<p class="font-bold text-sm uppercase tracking-widest">Real-time Feedback</p>
-<p class="text-secondary text-sm">Direct correction during live market sessions.</p>
+<p class="font-bold text-xs sm:text-sm uppercase tracking-widest">Real-time Feedback</p>
+<p class="text-secondary text-xs sm:text-sm">Direct correction during live market sessions.</p>
 </div>
 </li>
 <li class="flex items-start gap-4">
-<span class="material-symbols-outlined text-accent mt-1">check_circle</span>
+<span class="material-symbols-outlined text-accent mt-1 shrink-0">check_circle</span>
 <div>
-<p class="font-bold text-sm uppercase tracking-widest">Limited Intake</p>
-<p class="text-secondary text-sm">Focused attention from mentors with skin in the game.</p>
+<p class="font-bold text-xs sm:text-sm uppercase tracking-widest">Limited Intake</p>
+<p class="text-secondary text-xs sm:text-sm">Focused attention from mentors with skin in the game.</p>
 </div>
 </li>
 </ul>
@@ -210,30 +223,30 @@
 </div>
 </section>
 <!-- Courses Grid (Asymmetrical Layout) -->
-<section class="py-32 bg-surface-container/30" id="curriculum">
-<div class="max-w-container-max mx-auto px-8 md:px-margin-desktop">
-<div class="flex flex-col md:flex-row justify-between items-baseline mb-24 reveal">
+<section class="py-16 sm:py-24 md:py-32 bg-surface-container/30" id="curriculum">
+<div class="max-w-container-max mx-auto px-4 sm:px-8 md:px-margin-desktop">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-baseline mb-12 sm:mb-16 md:mb-24 reveal">
 <div class="max-w-xl">
-<h2 class="text-[10px] uppercase tracking-[0.3em] font-bold text-secondary mb-4">Strategic Paths</h2>
-<h3 class="text-5xl font-display tight-tracking font-semibold">Institutional Grade Programs.</h3>
+<h2 class="text-[10px] sm:text-xs uppercase tracking-[0.25em] sm:tracking-[0.3em] font-bold text-secondary mb-3 sm:mb-4">Strategic Paths</h2>
+<h3 class="text-3xl sm:text-4xl md:text-5xl font-display tight-tracking font-semibold">Institutional Grade Programs.</h3>
 </div>
-<a class="group flex items-center gap-4 text-xs font-bold uppercase tracking-widest mt-8 md:mt-0" href="#">
+<a class="group flex items-center gap-4 text-xs font-bold uppercase tracking-widest mt-6 md:mt-0 text-primary hover:text-accent transition-colors" href="#">
                     Explore all paths
                     <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
 </a>
 </div>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
 <!-- Course Card 1 -->
-<div class="bg-white border border-outline-variant p-10 rounded-xl editorial-shadow hover:-translate-y-2 transition-all duration-500 reveal group">
-<div class="flex justify-between items-start mb-12">
+<div class="bg-white border border-outline-variant p-6 sm:p-8 md:p-10 rounded-xl editorial-shadow hover:-translate-y-2 transition-all duration-500 reveal group">
+<div class="flex justify-between items-start mb-8 sm:mb-12">
 <div class="w-10 h-10 bg-accent/5 rounded flex items-center justify-center text-accent">
 <span class="material-symbols-outlined">analytics</span>
 </div>
 <span class="text-[10px] border border-outline-variant px-3 py-1 rounded-full uppercase font-bold text-secondary">8 Weeks</span>
 </div>
-<h4 class="text-2xl font-display font-semibold mb-4">Price Action Mastery</h4>
-<p class="text-secondary text-sm leading-relaxed mb-10 font-light">The fundamental logic of market auctions. Decoding institutional volume without lagging indicators.</p>
-<div class="space-y-3 mb-10">
+<h4 class="text-xl sm:text-2xl font-display font-semibold mb-3 sm:mb-4">Price Action Mastery</h4>
+<p class="text-secondary text-xs sm:text-sm leading-relaxed mb-8 sm:mb-10 font-light">The fundamental logic of market auctions. Decoding institutional volume without lagging indicators.</p>
+<div class="space-y-3 mb-8 sm:mb-10">
 <div class="flex items-center gap-2 text-[10px] font-bold text-accent uppercase tracking-tighter">
 <span class="relative flex h-2 w-2">
 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
@@ -246,22 +259,22 @@
                             Level: Foundations to Advanced
                         </div>
 </div>
-<div class="pt-8 border-t border-outline-variant flex justify-between items-center">
+<div class="pt-6 sm:pt-8 border-t border-outline-variant flex justify-between items-center">
 <span class="text-[10px] uppercase font-bold tracking-widest text-primary">Mentor: A. Reddy</span>
 <span class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
 </div>
 </div>
 <!-- Course Card 2 -->
-<div class="bg-white border border-outline-variant p-10 rounded-xl editorial-shadow hover:-translate-y-2 transition-all duration-500 reveal group" style="transition-delay: 150ms;">
-<div class="flex justify-between items-start mb-12">
+<div class="bg-white border border-outline-variant p-6 sm:p-8 md:p-10 rounded-xl editorial-shadow hover:-translate-y-2 transition-all duration-500 reveal group" style="transition-delay: 150ms;">
+<div class="flex justify-between items-start mb-8 sm:mb-12">
 <div class="w-10 h-10 bg-accent/5 rounded flex items-center justify-center text-accent">
 <span class="material-symbols-outlined">query_stats</span>
 </div>
 <span class="text-[10px] border border-outline-variant px-3 py-1 rounded-full uppercase font-bold text-secondary">12 Weeks</span>
 </div>
-<h4 class="text-2xl font-display font-semibold mb-4">Options Architecture</h4>
-<p class="text-secondary text-sm leading-relaxed mb-10 font-light">Advanced volatility trading and risk-defined hedging strategies for professional portfolio management.</p>
-<div class="space-y-3 mb-10">
+<h4 class="text-xl sm:text-2xl font-display font-semibold mb-3 sm:mb-4">Options Architecture</h4>
+<p class="text-secondary text-xs sm:text-sm leading-relaxed mb-8 sm:mb-10 font-light">Advanced volatility trading and risk-defined hedging strategies for professional portfolio management.</p>
+<div class="space-y-3 mb-8 sm:mb-10">
 <div class="flex items-center gap-2 text-[10px] font-bold text-accent uppercase tracking-tighter">
 <span class="relative flex h-2 w-2">
 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
@@ -274,22 +287,22 @@
                             Level: Expert / Professional
                         </div>
 </div>
-<div class="pt-8 border-t border-outline-variant flex justify-between items-center">
+<div class="pt-6 sm:pt-8 border-t border-outline-variant flex justify-between items-center">
 <span class="text-[10px] uppercase font-bold tracking-widest text-primary">Mentor: K. Varma</span>
 <span class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
 </div>
 </div>
 <!-- Course Card 3 -->
-<div class="bg-white border border-outline-variant p-10 rounded-xl editorial-shadow hover:-translate-y-2 transition-all duration-500 reveal group" style="transition-delay: 300ms;">
-<div class="flex justify-between items-start mb-12">
+<div class="bg-white border border-outline-variant p-6 sm:p-8 md:p-10 rounded-xl editorial-shadow hover:-translate-y-2 transition-all duration-500 reveal group" style="transition-delay: 300ms;">
+<div class="flex justify-between items-start mb-8 sm:mb-12">
 <div class="w-10 h-10 bg-accent/5 rounded flex items-center justify-center text-accent">
 <span class="material-symbols-outlined">psychology</span>
 </div>
 <span class="text-[10px] border border-outline-variant px-3 py-1 rounded-full uppercase font-bold text-secondary">4 Weeks</span>
 </div>
-<h4 class="text-2xl font-display font-semibold mb-4">Risk &amp; Psychology</h4>
-<p class="text-secondary text-sm leading-relaxed mb-10 font-light">The definitive guide to emotional regulation, position sizing, and the iron laws of capital preservation.</p>
-<div class="space-y-3 mb-10">
+<h4 class="text-xl sm:text-2xl font-display font-semibold mb-3 sm:mb-4">Risk &amp; Psychology</h4>
+<p class="text-secondary text-xs sm:text-sm leading-relaxed mb-8 sm:mb-10 font-light">The definitive guide to emotional regulation, position sizing, and the iron laws of capital preservation.</p>
+<div class="space-y-3 mb-8 sm:mb-10">
 <div class="flex items-center gap-2 text-[10px] font-bold text-accent uppercase tracking-tighter">
 <span class="relative flex h-2 w-2">
 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
@@ -302,7 +315,7 @@
                             Level: All Practitioners
                         </div>
 </div>
-<div class="pt-8 border-t border-outline-variant flex justify-between items-center">
+<div class="pt-6 sm:pt-8 border-t border-outline-variant flex justify-between items-center">
 <span class="text-[10px] uppercase font-bold tracking-widest text-primary">Mentor: Dr. M. Rao</span>
 <span class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
 </div>
@@ -311,12 +324,12 @@
 </div>
 </section>
 <!-- Collaborative Learning Section -->
-<section class="py-40 px-8 md:px-margin-desktop max-w-container-max mx-auto" id="institutional">
-<div class="grid grid-cols-1 lg:grid-cols-12 gap-20 items-center">
-<div class="lg:col-span-5 space-y-8 reveal">
-<h2 class="text-4xl font-display font-semibold leading-tight">Authentic learning.<br/>Verified outcomes.</h2>
-<p class="text-secondary leading-relaxed font-light">We ditch the hype and flashy lifestyle marketing. Our focus is purely on the data, the charts, and the discipline. Join a community of serious practitioners dedicated to the craft.</p>
-<div class="pt-6">
+<section class="py-16 sm:py-24 md:py-40 px-4 sm:px-8 md:px-margin-desktop max-w-container-max mx-auto" id="institutional">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-20 items-center">
+<div class="lg:col-span-5 space-y-6 sm:space-y-8 reveal">
+<h2 class="text-3xl sm:text-4xl font-display font-semibold leading-tight">Authentic learning.<br/>Verified outcomes.</h2>
+<p class="text-base sm:text-lg text-secondary leading-relaxed font-light">We ditch the hype and flashy lifestyle marketing. Our focus is purely on the data, the charts, and the discipline. Join a community of serious practitioners dedicated to the craft.</p>
+<div class="pt-4 sm:pt-6">
 <button class="flex items-center gap-4 text-xs font-bold uppercase tracking-widest border-b border-primary pb-2 lux-button">
                         View our community
                         <span class="material-symbols-outlined">trending_up</span>
@@ -331,16 +344,16 @@
 </div>
 </section>
 <!-- Final CTA -->
-<section class="py-32 reveal" id="insights">
-<div class="max-w-container-max mx-auto px-8 md:px-margin-desktop">
-<div class="bg-primary text-white p-16 md:p-24 rounded-2xl relative overflow-hidden text-center">
+<section class="py-16 sm:py-24 md:py-32 reveal" id="insights">
+<div class="max-w-container-max mx-auto px-4 sm:px-8 md:px-margin-desktop">
+<div class="bg-primary text-white p-8 sm:p-16 md:p-24 rounded-2xl relative overflow-hidden text-center">
 <div class="absolute top-0 right-0 w-96 h-96 bg-accent opacity-10 blur-[120px] -mr-48 -mt-48"></div>
-<div class="relative z-10 space-y-12 max-w-2xl mx-auto">
-<h2 class="text-4xl md:text-5xl font-display font-bold leading-tight">Elevate your market approach to institutional standards.</h2>
-<p class="text-lg text-white/60 font-light">Applications for the Autumn cohort are now being reviewed. Secure your seat in our next orientation.</p>
-<div class="flex flex-col sm:flex-row justify-center gap-6 pt-4">
-<button class="bg-white text-primary px-12 py-5 rounded-lg font-bold text-sm uppercase tracking-widest lux-button">Join Next Cohort</button>
-<button class="border border-white/20 text-white px-12 py-5 rounded-lg font-bold text-sm uppercase tracking-widest lux-button hover:bg-white/5">Consult an Advisor</button>
+<div class="relative z-10 space-y-8 sm:space-y-12 max-w-2xl mx-auto">
+<h2 class="text-2xl sm:text-4xl md:text-5xl font-display font-bold leading-tight">Elevate your market approach to institutional standards.</h2>
+<p class="text-base sm:text-lg text-white/60 font-light">Applications for the Autumn cohort are now being reviewed. Secure your seat in our next orientation.</p>
+<div class="flex flex-col sm:flex-row justify-center gap-4 sm:gap-6 pt-2 sm:pt-4">
+<button class="bg-white text-primary px-8 sm:px-12 py-4 sm:py-5 rounded-lg font-bold text-xs sm:text-sm uppercase tracking-widest lux-button">Join Next Cohort</button>
+<button class="border border-white/20 text-white px-8 sm:px-12 py-4 sm:py-5 rounded-lg font-bold text-xs sm:text-sm uppercase tracking-widest lux-button hover:bg-white/5">Consult an Advisor</button>
 </div>
 </div>
 </div>
@@ -348,43 +361,43 @@
 </section>
 </main>
 <!-- Footer -->
-<footer class="bg-white border-t border-outline-variant pt-24 pb-12">
-<div class="max-w-container-max mx-auto px-8 md:px-margin-desktop">
-<div class="grid grid-cols-1 md:grid-cols-12 gap-16 mb-24">
+<footer class="bg-white border-t border-outline-variant pt-16 md:pt-24 pb-12">
+<div class="max-w-container-max mx-auto px-4 sm:px-8 md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-16 mb-12 md:mb-24">
 <div class="md:col-span-4">
-<div class="text-2xl font-display font-bold tracking-tighter text-primary mb-8">HTI</div>
+<div class="text-2xl font-display font-bold tracking-tighter text-primary mb-4 sm:mb-8">HTI</div>
 <p class="text-secondary text-sm leading-relaxed max-w-xs font-light">
                     Hyderabad Trading Institute is committed to the highest standards of financial market education and disciplined execution protocols.
                 </p>
 </div>
 <div class="md:col-span-2">
-<h4 class="text-[10px] uppercase tracking-[0.2em] font-bold text-primary mb-8">Education</h4>
-<ul class="space-y-4">
+<h4 class="text-[10px] uppercase tracking-[0.2em] font-bold text-primary mb-4 sm:mb-8">Education</h4>
+<ul class="space-y-3 sm:space-y-4">
 <li><a class="text-secondary hover:text-primary transition-colors text-sm font-light" href="#curriculum">Curriculum</a></li>
 <li><a class="text-secondary hover:text-primary transition-colors text-sm font-light" href="#">Webinars</a></li>
 <li><a class="text-secondary hover:text-primary transition-colors text-sm font-light" href="#about">Mentorship</a></li>
 </ul>
 </div>
 <div class="md:col-span-2">
-<h4 class="text-[10px] uppercase tracking-[0.2em] font-bold text-primary mb-8">Company</h4>
-<ul class="space-y-4">
+<h4 class="text-[10px] uppercase tracking-[0.2em] font-bold text-primary mb-4 sm:mb-8">Company</h4>
+<ul class="space-y-3 sm:space-y-4">
 <li><a class="text-secondary hover:text-primary transition-colors text-sm font-light" href="#about">About Us</a></li>
 <li><a class="text-secondary hover:text-primary transition-colors text-sm font-light" href="#">Careers</a></li>
 <li><a class="text-secondary hover:text-primary transition-colors text-sm font-light" href="#">Contact</a></li>
 </ul>
 </div>
 <div class="md:col-span-4">
-<h4 class="text-[10px] uppercase tracking-[0.2em] font-bold text-primary mb-8">Intelligence</h4>
-<p class="text-secondary text-sm mb-8 font-light">Market insights delivered weekly to your inbox.</p>
+<h4 class="text-[10px] uppercase tracking-[0.2em] font-bold text-primary mb-4 sm:mb-8">Intelligence</h4>
+<p class="text-secondary text-sm mb-6 sm:mb-8 font-light">Market insights delivered weekly to your inbox.</p>
 <form class="flex border-b border-outline-variant pb-2" onsubmit="event.preventDefault(); alert('Thank you for subscribing to HTI Intelligence.');">
 <input class="bg-transparent text-sm w-full focus:outline-none placeholder:text-secondary/50 font-light" placeholder="Email Address" type="email" required/>
 <button class="text-primary" type="submit"><span class="material-symbols-outlined">east</span></button>
 </form>
 </div>
 </div>
-<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-8">
-<p class="text-[10px] uppercase tracking-[0.2em] font-bold text-secondary">© 2024 HYDERABAD TRADING INSTITUTE. ALL RIGHTS RESERVED.</p>
-<div class="flex gap-10">
+<div class="pt-8 border-t border-outline-variant flex flex-col md:flex-row justify-between items-center gap-6 md:gap-8">
+<p class="text-[10px] uppercase tracking-[0.15em] sm:tracking-[0.2em] font-bold text-secondary text-center md:text-left">© 2024 HYDERABAD TRADING INSTITUTE. ALL RIGHTS RESERVED.</p>
+<div class="flex flex-wrap justify-center gap-6 sm:gap-10">
 <a class="text-[10px] uppercase tracking-[0.1em] font-bold text-secondary hover:text-primary" href="#">Privacy</a>
 <a class="text-[10px] uppercase tracking-[0.1em] font-bold text-secondary hover:text-primary" href="#">Terms</a>
 <a class="text-[10px] uppercase tracking-[0.1em] font-bold text-secondary hover:text-primary" href="#">Risk Disclosure</a>
@@ -394,6 +407,20 @@
 </footer>
 <script>
     document.addEventListener('DOMContentLoaded', () => {
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileBtn && mobileMenu) {
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        }
+
         // Intersection Observer for Reveal Animations
         const observerOptions = { threshold: 0.1 };
         const revealObserver = new IntersectionObserver((entries) => {
